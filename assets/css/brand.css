@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light;
+  --brand-primary: #5b0f1e;
+  --brand-primary-dark: #3a0812;
+  --brand-accent: #c9a24b;
+  --brand-ink: #2a1c20;
+  --brand-muted: #75696c;
+  --brand-page: #f4efe6;
+  --brand-surface: #fffdf8;
+  --brand-border: #e4d7bf;
+  --brand-shadow: 0 16px 42px rgba(48, 12, 21, 0.11);
+  --brand-radius: 18px;
+  --brand-logo: url("../images/transylvania-logo.png");
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}

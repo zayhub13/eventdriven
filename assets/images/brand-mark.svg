@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">School brand mark</title>
+  <rect x="2" y="2" width="92" height="92" rx="24" fill="#fff"/>
+  <path d="M48 13 77 25v20c0 18-12 30-29 38C31 75 19 63 19 45V25z" fill="#176b57"/>
+  <path d="M33 36h30v5H33zm0 10h30v5H33zm0 10h21v5H33z" fill="#fff"/>
+  <circle cx="64" cy="63" r="8" fill="#d29b38"/>
+</svg>
